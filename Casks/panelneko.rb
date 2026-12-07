@@ -1,13 +1,13 @@
 cask "panelneko" do
-  version "0.12.0"
+  version "0.12.1"
 
   on_arm do
-    sha256 "86fa6dc8edfbc0afb9a219282e3c1e99ab742def4cf7d6cc90e16873a4fa7945"
+    sha256 "b3def5ac423af20af428d22042c499d749cf3c09d9ecb364aaf8c8aa6c138606"
 
     url "https://github.com/SakagamiJun/panelneko-reader/releases/download/v#{version}/panelneko-reader-macos-arm64.zip"
   end
   on_intel do
-    sha256 "828925e41197c5adb4ee08536877ebde007cf3721d76c822021fe9900f94d333"
+    sha256 "e6931224922007f519df65c79ad41d26ba30b2d7a107ef25f3fea65f53ee1efc"
 
     url "https://github.com/SakagamiJun/panelneko-reader/releases/download/v#{version}/panelneko-reader-macos-amd64.zip"
   end
